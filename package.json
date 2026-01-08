@@ -1,0 +1,27 @@
+{
+  "name": "effect-treeshaking",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "annotate": "babel ./node_modules/effect/dist/esm --out-dir ./node_modules/effect/dist/esm --plugins ./babel-plugin-pure.js --no-babelrc",
+    "clear": "rimraf node_modules"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "packageManager": "pnpm@10.27.0+sha512.72d699da16b1179c14ba9e64dc71c9a40988cbdc65c264cb0e489db7de917f20dcf4d64d8723625f2969ba52d4b7e2a1170682d9ac2a5dcaeaab732b7e16f04a",
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.5",
+    "@rollup/plugin-commonjs": "^28.0.1",
+    "@rollup/plugin-node-resolve": "^15.3.0",
+    "@rollup/plugin-typescript": "^12.1.2",
+    "rimraf": "^6.1.2",
+    "rollup": "^4.28.1",
+    "typescript": "^5.7.3"
+  },
+  "dependencies": {
+    "effect": "^3.19.14"
+  }
+}
